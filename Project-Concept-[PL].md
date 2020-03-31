@@ -19,3 +19,10 @@ Wymagania niefunkcjonalne:
     * Do stowrzenia aplikacji użyte zostanie IDE - Android Studio  
     * Język progrmowania użyty do napisania aplikacji - JAVA  
     * Użyty system kontroli wersji - GIT.  
+
+Wstępne rozplanowanie czasowe projektu:  
+    * 2 tydzień kwietnia - Aplikacja jest w stanie wykryć oraz nawiązać połączenie z urządzeniem (opaską)  
+    * 4 tydzień kwietnia - W pełni działający odbiór danych z urządzenia wraz z ich dekodowaniem   
+    * 1-2 tydzień maja - Wyświetlanie wybranych danych przez użytkownika (w najprostszej formie)
+    * 2-3 tydzień maja - Wykończenie pod względem graficznym aplikacji  
+    * 4 tydzień maja  - Testowanie aplikacji - usuwanie wykrytych problemów.
