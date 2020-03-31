@@ -13,7 +13,7 @@ Wymagania funkcjonalne:
 
 Wymagania niefunkcjonalne:  
     * Aplikacja stworzona będzie na urządzenia mobilne z systemem Android (minimum Android 7.0)  
-    * Urządzenie musi wspierać Bluetooth 4.0 (Bluetooth Low Energy - BLE)  
+    * Urządzenie musi wspierać Bluetooth 4.0  
     * Jako że w projekcie zachodzi interakcja z sensorami, do komunikacji między urządzeniami wykorzystany zostanie Bluetooth Low Energy  
     * W układzie GATT klient - GATT server, opaska przyjmuje rolę servera, urządzenie mobilne z zainstalowaną aplikacją - klienta  
     * Do stowrzenia aplikacji użyte zostanie IDE - Android Studio  
